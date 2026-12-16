@@ -2,8 +2,6 @@
 title: "دانش منطق"
 draft: false
 tags:
-  - درباره من
-  - معرفی
 ---
 
 <center><b>بسم الله الرحمن الرحیم</b></center>
