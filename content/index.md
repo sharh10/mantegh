@@ -1,5 +1,5 @@
 ---
-title: "سلام دنیا"
+title: "دانش منطق"
 draft: false
 tags:
   - درباره من
