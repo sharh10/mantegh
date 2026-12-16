@@ -1,0 +1,17 @@
+{
+	"nodes":[
+		{"id":"7af37c9bac5bb3f3","x":147,"y":914,"width":125,"height":60,"type":"text","text":"موجبه جزئی"},
+		{"id":"41cd7e90f9125a18","x":-182,"y":914,"width":125,"height":60,"type":"text","text":"سالبه حزئی"},
+		{"id":"5d57f9378e36ddc1","x":147,"y":617,"width":125,"height":60,"type":"text","text":"موجبه کلی"},
+		{"id":"8791ce8b870e08ec","x":-182,"y":617,"width":125,"height":60,"type":"text","text":"سالبه کلی"},
+		{"id":"60ac1155b6801c68","x":520,"y":617,"width":400,"height":400,"type":"file","file":"2.1.1.1.1 اسلام (و)/علوم اسلامی/4 علوم عقلی/1 منطق/کتب/کتاب دانش منطق/کتاب/بخش ۳ - منطق تصدیقات/فصل 2 - روش درست استدلال مباشر/درس 28 - جدول تناقض.md"}
+	],
+	"edges":[
+		{"id":"2751676012cb6d0b","fromNode":"5d57f9378e36ddc1","fromSide":"bottom","toNode":"7af37c9bac5bb3f3","toSide":"top","fromEnd":"arrow","label":"تداخل"},
+		{"id":"9df8f8a83a541bfa","fromNode":"5d57f9378e36ddc1","fromSide":"left","toNode":"8791ce8b870e08ec","toSide":"right","fromEnd":"arrow","label":"تضاد"},
+		{"id":"8923b3014ee767ab","fromNode":"8791ce8b870e08ec","fromSide":"bottom","toNode":"41cd7e90f9125a18","toSide":"top","fromEnd":"arrow","label":"تداخل"},
+		{"id":"c09d2933bce9d563","fromNode":"41cd7e90f9125a18","fromSide":"right","toNode":"7af37c9bac5bb3f3","toSide":"left","fromEnd":"arrow","label":"دخول تحت تضاد"},
+		{"id":"1d6548da58c66320","fromNode":"41cd7e90f9125a18","fromSide":"right","toNode":"5d57f9378e36ddc1","toSide":"left","fromEnd":"arrow","label":"تناقض"},
+		{"id":"84356eb90ea30a2a","fromNode":"8791ce8b870e08ec","fromSide":"right","toNode":"7af37c9bac5bb3f3","toSide":"left","fromEnd":"arrow"}
+	]
+}
